@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-28T06:42:24.688073",
+  "update_time": "2026-11-28T16:39:50.858545",
   "total": 33,
   "news": [
     {
@@ -7,7 +7,7 @@
       "title": "",
       "summary": "President and CEO of Computer & Communications Industry Association Matt Schruers joins The Lead.",
       "link": "https://www.cnn.com/videos/tech/2024/02/26/matt-schruers-supreme-court-social-media-censorship-free-speech-florida-texas-the-lead-jake-tapper.cnn",
-      "date": "2026-11-28T06:42:24.687995",
+      "date": "2026-11-28T16:39:50.858511",
       "category": "实时热点"
     },
     {
@@ -15,7 +15,7 @@
       "title": "",
       "summary": "CNN was at the inaugural event of one of the world's biggest tech shows, which casts a spotlight on the region's thriving startup ecosystem.",
       "link": "https://www.cnn.com/videos/tech/2024/03/01/exp-qatar-hosts-middle-east-web-summit-spc-intl.cnn",
-      "date": "2026-11-28T06:42:24.687989",
+      "date": "2026-11-28T16:39:50.858508",
       "category": "科技"
     },
     {
@@ -23,7 +23,7 @@
       "title": "",
       "summary": "A new government report warns that advanced Artificial Intelligence systems could pose an \"extinction-level threat\" to humans, and that the US must intervene. \"I think we should be mindful of it,\" says Ret. Admiral James Stavridis. But he adds, \"there have been big inventions in the past - the printing press, electricity, the internet - all of these have been a decried for the possibility of nefarious activity.\"",
       "link": "https://www.cnn.com/videos/tech/2024/03/16/smr-ai-threat-to-existence-of-humans.cnn",
-      "date": "2026-11-28T06:42:24.687972",
+      "date": "2026-11-28T16:39:50.858497",
       "category": "实时热点"
     },
     {
@@ -31,7 +31,7 @@
       "title": "",
       "summary": "Fareed hosts a spirited debate on the House bill that could lead to a US ban on TikTok, with the American Enterprise Institute's Kori Schake and Glen Gerstell, former general counsel for the National Security Agency. They discuss national-security risks the Chinese-owned app might pose given its many American users.",
       "link": "https://www.cnn.com/videos/tech/2024/03/17/gps-0317-tiktok-ban-in-the-us.cnn",
-      "date": "2026-11-28T06:42:24.687956",
+      "date": "2026-11-28T16:39:50.858487",
       "category": "实时热点"
     },
     {
@@ -39,7 +39,7 @@
       "title": "",
       "summary": "Grammy award-winning artist Ne-Yo joins CNN's Laura Coates to discuss the impact of artificial intelligence on the music industry.",
       "link": "https://www.cnn.com/videos/tech/2024/04/05/ne-yo-ai-impact-music-contd-lcl-vpx.cnn",
-      "date": "2026-11-28T06:42:24.687945",
+      "date": "2026-11-28T16:39:50.858480",
       "category": "实时热点"
     },
     {
@@ -47,7 +47,7 @@
       "title": "",
       "summary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
       "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-      "date": "2026-11-28T06:42:24.687938",
+      "date": "2026-11-28T16:39:50.858476",
       "category": "科技"
     },
     {
@@ -55,7 +55,7 @@
       "title": "",
       "summary": "In London, a mobile phone is stolen every 6 minutes. \"If I steal your phone, I'm stealing a thousand dollars,\" says digital identity expert David Birch. But \"If I can get into your bank account, I can steal $100,000. So that's what they really want.\" So there are important steps to take immediately - including turning off message preview.",
       "link": "https://www.cnn.com/videos/tech/2024/06/15/mobile-phone-theft-on-the-rise.cnn",
-      "date": "2026-11-28T06:42:24.687920",
+      "date": "2026-11-28T16:39:50.858465",
       "category": "实时热点"
     },
     {
@@ -63,7 +63,7 @@
       "title": "",
       "summary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
       "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-      "date": "2026-11-28T06:42:24.687902",
+      "date": "2026-11-28T16:39:50.858455",
       "category": "科技"
     },
     {
@@ -71,71 +71,71 @@
       "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
       "summary": "",
       "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
-      "date": "2026-11-28T06:42:23.984218",
+      "date": "2026-11-28T16:39:50.409795",
       "category": "科技"
     },
     {
       "source": "BBC News",
-      "title": "Pharmacies get new powers to swap prescriptions during shortages",
-      "summary": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T06:00:11",
-      "category": "财金"
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+      "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T16:18:58",
+      "category": "民生"
     },
     {
       "source": "BBC News",
-      "title": "Set time aside for children to read for pleasure, schools to be told",
-      "summary": "The government says its new cirriculum hopes to reverse declining literacy rates and combat \"mindless scrolling\".",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T02:20:49",
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T16:18:15",
       "category": "实时热点"
     },
     {
       "source": "BBC News",
-      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-      "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T22:03:22",
+      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
+      "summary": "Two forces are being investigated after Friday's late night crash on Rugeley Road in Hednesford.",
+      "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T15:46:34",
       "category": "实时热点"
     },
     {
       "source": "BBC News",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T21:55:53",
+      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+      "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T14:43:12",
+      "category": "民生"
+    },
+    {
+      "source": "BBC News",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T13:36:36",
       "category": "科技"
     },
     {
       "source": "BBC News",
-      "title": "Charity founded in Captain Tom's name bids to be struck off",
-      "summary": "The charity is now known as the 1189808 Foundation, having dropped the late fundraiser's name.",
-      "link": "https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T21:26:30",
-      "category": "科技"
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T10:34:58",
+      "category": "民生"
     },
     {
       "source": "BBC News",
-      "title": "Millions lose access to benefits and pensions services after 'cyber incident'",
-      "summary": "The Department for Work and Pensions says some of its services were taken offline as a precaution.",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T20:42:44",
+      "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
+      "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T03:03:36",
       "category": "实时热点"
     },
     {
       "source": "BBC News",
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T18:42:50",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "'Calculating predator' who blackmailed girls into self-harm jailed for 14 and a half years",
-      "summary": "Beau-Jack Mensforth is jailed for preying on nine girls, the youngest aged 12, across the world.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4ypkldpzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T17:47:14",
+      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
+      "summary": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T01:12:28",
       "category": "科技"
     },
     {
