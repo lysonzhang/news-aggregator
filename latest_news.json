@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-04T16:40:51.942143",
+  "update_time": "2026-12-05T06:28:28.669215",
   "total": 33,
   "news": [
     {
@@ -7,7 +7,7 @@
       "title": "",
       "summary": "President and CEO of Computer & Communications Industry Association Matt Schruers joins The Lead.",
       "link": "https://www.cnn.com/videos/tech/2024/02/26/matt-schruers-supreme-court-social-media-censorship-free-speech-florida-texas-the-lead-jake-tapper.cnn",
-      "date": "2026-12-04T16:40:51.942066",
+      "date": "2026-12-05T06:28:28.669148",
       "category": "实时热点"
     },
     {
@@ -15,7 +15,7 @@
       "title": "",
       "summary": "CNN was at the inaugural event of one of the world's biggest tech shows, which casts a spotlight on the region's thriving startup ecosystem.",
       "link": "https://www.cnn.com/videos/tech/2024/03/01/exp-qatar-hosts-middle-east-web-summit-spc-intl.cnn",
-      "date": "2026-12-04T16:40:51.942061",
+      "date": "2026-12-05T06:28:28.669142",
       "category": "科技"
     },
     {
@@ -23,7 +23,7 @@
       "title": "",
       "summary": "A new government report warns that advanced Artificial Intelligence systems could pose an \"extinction-level threat\" to humans, and that the US must intervene. \"I think we should be mindful of it,\" says Ret. Admiral James Stavridis. But he adds, \"there have been big inventions in the past - the printing press, electricity, the internet - all of these have been a decried for the possibility of nefarious activity.\"",
       "link": "https://www.cnn.com/videos/tech/2024/03/16/smr-ai-threat-to-existence-of-humans.cnn",
-      "date": "2026-12-04T16:40:51.942047",
+      "date": "2026-12-05T06:28:28.669126",
       "category": "实时热点"
     },
     {
@@ -31,7 +31,7 @@
       "title": "",
       "summary": "Fareed hosts a spirited debate on the House bill that could lead to a US ban on TikTok, with the American Enterprise Institute's Kori Schake and Glen Gerstell, former general counsel for the National Security Agency. They discuss national-security risks the Chinese-owned app might pose given its many American users.",
       "link": "https://www.cnn.com/videos/tech/2024/03/17/gps-0317-tiktok-ban-in-the-us.cnn",
-      "date": "2026-12-04T16:40:51.942035",
+      "date": "2026-12-05T06:28:28.669111",
       "category": "实时热点"
     },
     {
@@ -39,7 +39,7 @@
       "title": "",
       "summary": "Grammy award-winning artist Ne-Yo joins CNN's Laura Coates to discuss the impact of artificial intelligence on the music industry.",
       "link": "https://www.cnn.com/videos/tech/2024/04/05/ne-yo-ai-impact-music-contd-lcl-vpx.cnn",
-      "date": "2026-12-04T16:40:51.942025",
+      "date": "2026-12-05T06:28:28.669100",
       "category": "实时热点"
     },
     {
@@ -47,7 +47,7 @@
       "title": "",
       "summary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
       "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-      "date": "2026-12-04T16:40:51.942019",
+      "date": "2026-12-05T06:28:28.669092",
       "category": "科技"
     },
     {
@@ -55,7 +55,7 @@
       "title": "",
       "summary": "In London, a mobile phone is stolen every 6 minutes. \"If I steal your phone, I'm stealing a thousand dollars,\" says digital identity expert David Birch. But \"If I can get into your bank account, I can steal $100,000. So that's what they really want.\" So there are important steps to take immediately - including turning off message preview.",
       "link": "https://www.cnn.com/videos/tech/2024/06/15/mobile-phone-theft-on-the-rise.cnn",
-      "date": "2026-12-04T16:40:51.942003",
+      "date": "2026-12-05T06:28:28.669074",
       "category": "实时热点"
     },
     {
@@ -63,7 +63,7 @@
       "title": "",
       "summary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
       "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-      "date": "2026-12-04T16:40:51.941986",
+      "date": "2026-12-05T06:28:28.669055",
       "category": "科技"
     },
     {
@@ -71,32 +71,64 @@
       "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
       "summary": "",
       "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
-      "date": "2026-12-04T16:40:51.021555",
+      "date": "2026-12-05T06:28:28.286692",
       "category": "科技"
     },
     {
       "source": "BBC News",
-      "title": "Man, 28, denies killing politician Ann Widdecombe",
-      "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
-      "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T16:13:47",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T16:09:39",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T15:41:38",
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:05:01",
       "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:01:17",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T03:57:42",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T03:48:08",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Huang said 'I do not recall' 138 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T03:44:06",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+      "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T01:00:02",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+      "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim",
+      "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T20:19:27",
+      "category": "科技"
     },
     {
       "source": "BBC News",
@@ -105,38 +137,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T15:32:43",
       "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Watch: What we know about deadly accident at nuclear research centre",
-      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T14:19:25",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
-      "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
-      "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T13:30:23",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-      "summary": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T13:27:20",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Watch: Packages stolen from doorways tracked by BBC",
-      "summary": "Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.",
-      "link": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T05:59:48",
-      "category": "实时热点"
     },
     {
       "source": "CNN Top Stories",
