@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-23T05:04:11.479908",
+  "update_time": "2026-12-23T15:34:00.295298",
   "total": 33,
   "news": [
     {
@@ -7,7 +7,7 @@
       "title": "",
       "summary": "President and CEO of Computer & Communications Industry Association Matt Schruers joins The Lead.",
       "link": "https://www.cnn.com/videos/tech/2024/02/26/matt-schruers-supreme-court-social-media-censorship-free-speech-florida-texas-the-lead-jake-tapper.cnn",
-      "date": "2026-12-23T05:04:11.479851",
+      "date": "2026-12-23T15:34:00.295247",
       "category": "实时热点"
     },
     {
@@ -15,7 +15,7 @@
       "title": "",
       "summary": "CNN was at the inaugural event of one of the world's biggest tech shows, which casts a spotlight on the region's thriving startup ecosystem.",
       "link": "https://www.cnn.com/videos/tech/2024/03/01/exp-qatar-hosts-middle-east-web-summit-spc-intl.cnn",
-      "date": "2026-12-23T05:04:11.479845",
+      "date": "2026-12-23T15:34:00.295242",
       "category": "科技"
     },
     {
@@ -23,7 +23,7 @@
       "title": "",
       "summary": "A new government report warns that advanced Artificial Intelligence systems could pose an \"extinction-level threat\" to humans, and that the US must intervene. \"I think we should be mindful of it,\" says Ret. Admiral James Stavridis. But he adds, \"there have been big inventions in the past - the printing press, electricity, the internet - all of these have been a decried for the possibility of nefarious activity.\"",
       "link": "https://www.cnn.com/videos/tech/2024/03/16/smr-ai-threat-to-existence-of-humans.cnn",
-      "date": "2026-12-23T05:04:11.479829",
+      "date": "2026-12-23T15:34:00.295230",
       "category": "实时热点"
     },
     {
@@ -31,7 +31,7 @@
       "title": "",
       "summary": "Fareed hosts a spirited debate on the House bill that could lead to a US ban on TikTok, with the American Enterprise Institute's Kori Schake and Glen Gerstell, former general counsel for the National Security Agency. They discuss national-security risks the Chinese-owned app might pose given its many American users.",
       "link": "https://www.cnn.com/videos/tech/2024/03/17/gps-0317-tiktok-ban-in-the-us.cnn",
-      "date": "2026-12-23T05:04:11.479815",
+      "date": "2026-12-23T15:34:00.295219",
       "category": "实时热点"
     },
     {
@@ -39,7 +39,7 @@
       "title": "",
       "summary": "Grammy award-winning artist Ne-Yo joins CNN's Laura Coates to discuss the impact of artificial intelligence on the music industry.",
       "link": "https://www.cnn.com/videos/tech/2024/04/05/ne-yo-ai-impact-music-contd-lcl-vpx.cnn",
-      "date": "2026-12-23T05:04:11.479804",
+      "date": "2026-12-23T15:34:00.295210",
       "category": "实时热点"
     },
     {
@@ -47,7 +47,7 @@
       "title": "",
       "summary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
       "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-      "date": "2026-12-23T05:04:11.479796",
+      "date": "2026-12-23T15:34:00.295205",
       "category": "科技"
     },
     {
@@ -55,7 +55,7 @@
       "title": "",
       "summary": "In London, a mobile phone is stolen every 6 minutes. \"If I steal your phone, I'm stealing a thousand dollars,\" says digital identity expert David Birch. But \"If I can get into your bank account, I can steal $100,000. So that's what they really want.\" So there are important steps to take immediately - including turning off message preview.",
       "link": "https://www.cnn.com/videos/tech/2024/06/15/mobile-phone-theft-on-the-rise.cnn",
-      "date": "2026-12-23T05:04:11.479779",
+      "date": "2026-12-23T15:34:00.295190",
       "category": "实时热点"
     },
     {
@@ -63,7 +63,7 @@
       "title": "",
       "summary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
       "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-      "date": "2026-12-23T05:04:11.479762",
+      "date": "2026-12-23T15:34:00.295172",
       "category": "科技"
     },
     {
@@ -71,48 +71,64 @@
       "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
       "summary": "",
       "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
-      "date": "2026-12-23T05:04:11.068574",
+      "date": "2026-12-23T15:33:59.614536",
       "category": "科技"
     },
     {
       "source": "BBC News",
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-      "summary": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
+      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+      "summary": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+      "link": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T15:16:52",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T14:08:12",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Farage to receive state-funded armed security after increase in threats",
+      "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T13:33:31",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T13:25:05",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+      "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T12:48:59",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T12:36:17",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
       "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T04:51:32",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T03:54:52",
+      "date": "2026-12-23T12:30:29",
       "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
-      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T02:27:39",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T02:16:02",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T01:08:35",
-      "category": "实时热点"
     },
     {
       "source": "BBC News",
@@ -121,22 +137,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T00:36:26",
       "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-      "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T00:10:34",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Teenager found with fatal stab wounds after crash",
-      "summary": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T17:14:37",
-      "category": "实时热点"
     },
     {
       "source": "CNN Top Stories",
