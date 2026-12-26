@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25T15:30:11.637692",
+  "update_time": "2026-12-26T04:54:32.806532",
   "total": 33,
   "news": [
     {
@@ -7,7 +7,7 @@
       "title": "",
       "summary": "President and CEO of Computer & Communications Industry Association Matt Schruers joins The Lead.",
       "link": "https://www.cnn.com/videos/tech/2024/02/26/matt-schruers-supreme-court-social-media-censorship-free-speech-florida-texas-the-lead-jake-tapper.cnn",
-      "date": "2026-12-25T15:30:11.637604",
+      "date": "2026-12-26T04:54:32.806483",
       "category": "实时热点"
     },
     {
@@ -15,7 +15,7 @@
       "title": "",
       "summary": "CNN was at the inaugural event of one of the world's biggest tech shows, which casts a spotlight on the region's thriving startup ecosystem.",
       "link": "https://www.cnn.com/videos/tech/2024/03/01/exp-qatar-hosts-middle-east-web-summit-spc-intl.cnn",
-      "date": "2026-12-25T15:30:11.637598",
+      "date": "2026-12-26T04:54:32.806479",
       "category": "科技"
     },
     {
@@ -23,7 +23,7 @@
       "title": "",
       "summary": "A new government report warns that advanced Artificial Intelligence systems could pose an \"extinction-level threat\" to humans, and that the US must intervene. \"I think we should be mindful of it,\" says Ret. Admiral James Stavridis. But he adds, \"there have been big inventions in the past - the printing press, electricity, the internet - all of these have been a decried for the possibility of nefarious activity.\"",
       "link": "https://www.cnn.com/videos/tech/2024/03/16/smr-ai-threat-to-existence-of-humans.cnn",
-      "date": "2026-12-25T15:30:11.637582",
+      "date": "2026-12-26T04:54:32.806466",
       "category": "实时热点"
     },
     {
@@ -31,7 +31,7 @@
       "title": "",
       "summary": "Fareed hosts a spirited debate on the House bill that could lead to a US ban on TikTok, with the American Enterprise Institute's Kori Schake and Glen Gerstell, former general counsel for the National Security Agency. They discuss national-security risks the Chinese-owned app might pose given its many American users.",
       "link": "https://www.cnn.com/videos/tech/2024/03/17/gps-0317-tiktok-ban-in-the-us.cnn",
-      "date": "2026-12-25T15:30:11.637568",
+      "date": "2026-12-26T04:54:32.806455",
       "category": "实时热点"
     },
     {
@@ -39,7 +39,7 @@
       "title": "",
       "summary": "Grammy award-winning artist Ne-Yo joins CNN's Laura Coates to discuss the impact of artificial intelligence on the music industry.",
       "link": "https://www.cnn.com/videos/tech/2024/04/05/ne-yo-ai-impact-music-contd-lcl-vpx.cnn",
-      "date": "2026-12-25T15:30:11.637556",
+      "date": "2026-12-26T04:54:32.806447",
       "category": "实时热点"
     },
     {
@@ -47,7 +47,7 @@
       "title": "",
       "summary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
       "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-      "date": "2026-12-25T15:30:11.637549",
+      "date": "2026-12-26T04:54:32.806442",
       "category": "科技"
     },
     {
@@ -55,7 +55,7 @@
       "title": "",
       "summary": "In London, a mobile phone is stolen every 6 minutes. \"If I steal your phone, I'm stealing a thousand dollars,\" says digital identity expert David Birch. But \"If I can get into your bank account, I can steal $100,000. So that's what they really want.\" So there are important steps to take immediately - including turning off message preview.",
       "link": "https://www.cnn.com/videos/tech/2024/06/15/mobile-phone-theft-on-the-rise.cnn",
-      "date": "2026-12-25T15:30:11.637531",
+      "date": "2026-12-26T04:54:32.806427",
       "category": "实时热点"
     },
     {
@@ -63,7 +63,7 @@
       "title": "",
       "summary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
       "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-      "date": "2026-12-25T15:30:11.637510",
+      "date": "2026-12-26T04:54:32.806409",
       "category": "科技"
     },
     {
@@ -71,7 +71,63 @@
       "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
       "summary": "",
       "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
-      "date": "2026-12-25T15:30:10.957367",
+      "date": "2026-12-26T04:54:32.125101",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T04:14:53",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T03:50:18",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+      "summary": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T00:07:34",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T00:00:29",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25T21:15:05",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25T21:01:04",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25T17:42:42",
       "category": "科技"
     },
     {
@@ -79,63 +135,7 @@
       "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
       "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
       "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T15:15:38",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Watch: The King's Christmas message in full",
-      "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-      "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T15:10:04",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Camilla misses traditional service at Sandringham due to flu",
-      "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T14:18:05",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "China warns of global economic chaos over US chip law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T14:01:20",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T13:03:48",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T13:00:11",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
-      "summary": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T08:31:12",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-      "summary": "How much attention did you pay to what happened in the world between January and March 2026?",
-      "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T01:25:04",
+      "date": "2026-12-25T15:33:54",
       "category": "科技"
     },
     {
