@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-28T05:07:22.999048",
+  "update_time": "2026-12-28T18:40:18.517438",
   "total": 33,
   "news": [
     {
@@ -7,7 +7,7 @@
       "title": "",
       "summary": "President and CEO of Computer & Communications Industry Association Matt Schruers joins The Lead.",
       "link": "https://www.cnn.com/videos/tech/2024/02/26/matt-schruers-supreme-court-social-media-censorship-free-speech-florida-texas-the-lead-jake-tapper.cnn",
-      "date": "2026-12-28T05:07:22.999001",
+      "date": "2026-12-28T18:40:18.517372",
       "category": "实时热点"
     },
     {
@@ -15,7 +15,7 @@
       "title": "",
       "summary": "CNN was at the inaugural event of one of the world's biggest tech shows, which casts a spotlight on the region's thriving startup ecosystem.",
       "link": "https://www.cnn.com/videos/tech/2024/03/01/exp-qatar-hosts-middle-east-web-summit-spc-intl.cnn",
-      "date": "2026-12-28T05:07:22.998996",
+      "date": "2026-12-28T18:40:18.517346",
       "category": "科技"
     },
     {
@@ -23,7 +23,7 @@
       "title": "",
       "summary": "A new government report warns that advanced Artificial Intelligence systems could pose an \"extinction-level threat\" to humans, and that the US must intervene. \"I think we should be mindful of it,\" says Ret. Admiral James Stavridis. But he adds, \"there have been big inventions in the past - the printing press, electricity, the internet - all of these have been a decried for the possibility of nefarious activity.\"",
       "link": "https://www.cnn.com/videos/tech/2024/03/16/smr-ai-threat-to-existence-of-humans.cnn",
-      "date": "2026-12-28T05:07:22.998983",
+      "date": "2026-12-28T18:40:18.517330",
       "category": "实时热点"
     },
     {
@@ -31,7 +31,7 @@
       "title": "",
       "summary": "Fareed hosts a spirited debate on the House bill that could lead to a US ban on TikTok, with the American Enterprise Institute's Kori Schake and Glen Gerstell, former general counsel for the National Security Agency. They discuss national-security risks the Chinese-owned app might pose given its many American users.",
       "link": "https://www.cnn.com/videos/tech/2024/03/17/gps-0317-tiktok-ban-in-the-us.cnn",
-      "date": "2026-12-28T05:07:22.998972",
+      "date": "2026-12-28T18:40:18.517315",
       "category": "实时热点"
     },
     {
@@ -39,7 +39,7 @@
       "title": "",
       "summary": "Grammy award-winning artist Ne-Yo joins CNN's Laura Coates to discuss the impact of artificial intelligence on the music industry.",
       "link": "https://www.cnn.com/videos/tech/2024/04/05/ne-yo-ai-impact-music-contd-lcl-vpx.cnn",
-      "date": "2026-12-28T05:07:22.998964",
+      "date": "2026-12-28T18:40:18.517305",
       "category": "实时热点"
     },
     {
@@ -47,7 +47,7 @@
       "title": "",
       "summary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
       "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-      "date": "2026-12-28T05:07:22.998958",
+      "date": "2026-12-28T18:40:18.517298",
       "category": "科技"
     },
     {
@@ -55,7 +55,7 @@
       "title": "",
       "summary": "In London, a mobile phone is stolen every 6 minutes. \"If I steal your phone, I'm stealing a thousand dollars,\" says digital identity expert David Birch. But \"If I can get into your bank account, I can steal $100,000. So that's what they really want.\" So there are important steps to take immediately - including turning off message preview.",
       "link": "https://www.cnn.com/videos/tech/2024/06/15/mobile-phone-theft-on-the-rise.cnn",
-      "date": "2026-12-28T05:07:22.998944",
+      "date": "2026-12-28T18:40:18.517281",
       "category": "实时热点"
     },
     {
@@ -63,7 +63,7 @@
       "title": "",
       "summary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
       "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-      "date": "2026-12-28T05:07:22.998926",
+      "date": "2026-12-28T18:40:18.517261",
       "category": "科技"
     },
     {
@@ -71,16 +71,64 @@
       "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
       "summary": "",
       "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
-      "date": "2026-12-28T05:07:22.063105",
+      "date": "2026-12-28T18:40:17.805826",
       "category": "科技"
     },
     {
       "source": "BBC News",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T04:52:41",
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+      "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T18:15:46",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+      "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T17:05:14",
       "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T16:53:59",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "What we know so far about US attack on Cuba",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T16:36:02",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T14:56:00",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T10:58:53",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T09:09:15",
+      "category": "实时热点"
     },
     {
       "source": "BBC News",
@@ -89,54 +137,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T04:29:56",
       "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-      "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
-      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T03:49:15",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T03:37:58",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-      "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T23:45:03",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T23:05:52",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T19:07:14",
-      "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T17:51:10",
-      "category": "实时热点"
     },
     {
       "source": "CNN Top Stories",
