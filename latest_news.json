@@ -1,5 +1,5 @@
 {
-  "update_time": "2027-01-01T16:25:44.813136",
+  "update_time": "2027-01-02T05:09:52.229534",
   "total": 33,
   "news": [
     {
@@ -7,7 +7,7 @@
       "title": "",
       "summary": "President and CEO of Computer & Communications Industry Association Matt Schruers joins The Lead.",
       "link": "https://www.cnn.com/videos/tech/2024/02/26/matt-schruers-supreme-court-social-media-censorship-free-speech-florida-texas-the-lead-jake-tapper.cnn",
-      "date": "2027-01-01T16:25:44.813065",
+      "date": "2027-01-02T05:09:52.229438",
       "category": "实时热点"
     },
     {
@@ -15,7 +15,7 @@
       "title": "",
       "summary": "CNN was at the inaugural event of one of the world's biggest tech shows, which casts a spotlight on the region's thriving startup ecosystem.",
       "link": "https://www.cnn.com/videos/tech/2024/03/01/exp-qatar-hosts-middle-east-web-summit-spc-intl.cnn",
-      "date": "2027-01-01T16:25:44.813059",
+      "date": "2027-01-02T05:09:52.229433",
       "category": "科技"
     },
     {
@@ -23,7 +23,7 @@
       "title": "",
       "summary": "A new government report warns that advanced Artificial Intelligence systems could pose an \"extinction-level threat\" to humans, and that the US must intervene. \"I think we should be mindful of it,\" says Ret. Admiral James Stavridis. But he adds, \"there have been big inventions in the past - the printing press, electricity, the internet - all of these have been a decried for the possibility of nefarious activity.\"",
       "link": "https://www.cnn.com/videos/tech/2024/03/16/smr-ai-threat-to-existence-of-humans.cnn",
-      "date": "2027-01-01T16:25:44.813043",
+      "date": "2027-01-02T05:09:52.229416",
       "category": "实时热点"
     },
     {
@@ -31,7 +31,7 @@
       "title": "",
       "summary": "Fareed hosts a spirited debate on the House bill that could lead to a US ban on TikTok, with the American Enterprise Institute's Kori Schake and Glen Gerstell, former general counsel for the National Security Agency. They discuss national-security risks the Chinese-owned app might pose given its many American users.",
       "link": "https://www.cnn.com/videos/tech/2024/03/17/gps-0317-tiktok-ban-in-the-us.cnn",
-      "date": "2027-01-01T16:25:44.813029",
+      "date": "2027-01-02T05:09:52.229401",
       "category": "实时热点"
     },
     {
@@ -39,7 +39,7 @@
       "title": "",
       "summary": "Grammy award-winning artist Ne-Yo joins CNN's Laura Coates to discuss the impact of artificial intelligence on the music industry.",
       "link": "https://www.cnn.com/videos/tech/2024/04/05/ne-yo-ai-impact-music-contd-lcl-vpx.cnn",
-      "date": "2027-01-01T16:25:44.813018",
+      "date": "2027-01-02T05:09:52.229390",
       "category": "实时热点"
     },
     {
@@ -47,7 +47,7 @@
       "title": "",
       "summary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
       "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-      "date": "2027-01-01T16:25:44.813011",
+      "date": "2027-01-02T05:09:52.229382",
       "category": "科技"
     },
     {
@@ -55,7 +55,7 @@
       "title": "",
       "summary": "In London, a mobile phone is stolen every 6 minutes. \"If I steal your phone, I'm stealing a thousand dollars,\" says digital identity expert David Birch. But \"If I can get into your bank account, I can steal $100,000. So that's what they really want.\" So there are important steps to take immediately - including turning off message preview.",
       "link": "https://www.cnn.com/videos/tech/2024/06/15/mobile-phone-theft-on-the-rise.cnn",
-      "date": "2027-01-01T16:25:44.812993",
+      "date": "2027-01-02T05:09:52.229364",
       "category": "实时热点"
     },
     {
@@ -63,7 +63,7 @@
       "title": "",
       "summary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
       "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-      "date": "2027-01-01T16:25:44.812976",
+      "date": "2027-01-02T05:09:52.229344",
       "category": "科技"
     },
     {
@@ -71,48 +71,64 @@
       "title": "Dominion still has pending lawsuits against election deniers such as Rudy Giuliani and Sidney Powell",
       "summary": "",
       "link": "https://www.cnn.com/business/live-news/fox-news-dominion-trial-04-18-23/h_8d51e3ae2714edaa0dace837305d03b8",
-      "date": "2027-01-01T16:25:44.328082",
+      "date": "2027-01-02T05:09:51.631577",
       "category": "科技"
     },
     {
       "source": "BBC News",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T15:21:46",
-      "category": "民生"
-    },
-    {
-      "source": "BBC News",
-      "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-      "summary": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T14:22:43",
+      "title": "We're hearing sirens and seeing flares:  BBC reporter in Jerusalem",
+      "summary": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
+      "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T05:01:01",
       "category": "科技"
     },
     {
       "source": "BBC News",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T13:10:09",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T03:30:48",
       "category": "实时热点"
     },
     {
       "source": "BBC News",
-      "title": "Teen dies after car carrying seven people crashes",
-      "summary": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
-      "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T12:26:53",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T03:28:53",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T03:28:08",
+      "category": "科技"
+    },
+    {
+      "source": "BBC News",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T23:42:46",
+      "category": "实时热点"
+    },
+    {
+      "source": "BBC News",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T17:37:50",
       "category": "民生"
     },
     {
       "source": "BBC News",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T11:47:07",
-      "category": "民生"
+      "title": "Inside the Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T17:12:38",
+      "category": "实时热点"
     },
     {
       "source": "BBC News",
@@ -121,22 +137,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "date": "2027-01-01T10:43:50",
       "category": "实时热点"
-    },
-    {
-      "source": "BBC News",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T10:41:37",
-      "category": "科技"
-    },
-    {
-      "source": "BBC News",
-      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-      "summary": "The 23 contestants also include a political assistant, an A&amp;E nurse, a bus driver, a farmer and a primary school teacher.",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T02:07:11",
-      "category": "科技"
     },
     {
       "source": "CNN Top Stories",
